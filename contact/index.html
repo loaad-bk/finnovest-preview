@@ -3738,13 +3738,13 @@ html body .ox .tx-a{text-align:right}
             <a class="alink" data-go="at-overview" href="../advised-trading/"><span class="c"><svg viewBox="0 0 24 24"><path d="M8 4l8 8-8 8"></path></svg></span>What is Advised-trading?</a>
           </div>
         </div></div>
-      <div class="dd dd-mega"><button class="dd-t" type="button" aria-expanded="false">Solutions<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg></button>
+      <div class="dd dd-mega on"><button class="dd-t" type="button" aria-expanded="false">Solutions<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg></button>
         <div class="dd-p mm mm-short">
           <div class="mm-col mm-core">
             <div class="mm-head"><span class="mm-eb">Institutions</span>
               <svg class="mm-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5L12 4l9 5.5"></path><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"></path><path d="M3 20.5h18"></path></svg></div>
             <div class="mm-list">
-              <a class="mm-it" data-go="sol-banks" href="../banks/"><span><span class="t">Banks</span></span></a>
+              <a class="mm-it on" data-go="sol-banks" href="../banks/"><span><span class="t">Banks</span></span></a>
               <a class="mm-it" data-go="sol-brokerages" href="../brokerages/"><span><span class="t">Brokerages</span></span></a>
               <a class="mm-it" data-go="sol-wealth" href="../wealth-managers/"><span><span class="t">Wealth managers</span></span></a>
             </div>
@@ -6129,7 +6129,7 @@ html body #os-future .ox-cta.r-cta .ox-h2 em{font-family:'Playfair Display',Geor
 html body #os-future .ox-cta.r-cta .ox-pill.ox-m,html body #os-future .ox-cta.r-cta .ox-pill.ox-m:hover{background:#07282A!important;color:#fff!important}
 
 html body #os-future .ox-ch .ox-tile.pp-photo{position:relative;padding:0!important;background:none!important;box-shadow:none!important;min-height:600px;overflow:visible;display:block}
-html body #os-future .pp-photo .pp-img{position:absolute;inset:0 64px 0 0;width:calc(100% - 64px);height:100%;object-fit:cover;object-position:80% 35%;border-radius:4px;display:block}
+html body #os-future .pp-photo .pp-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:80% 35%;border-radius:4px;display:block}
 html body #os-future .pp-photo .ox-phone{position:absolute!important;right:-36px;bottom:-56px;transform:scale(.62);transform-origin:100% 100%;z-index:2;margin:0!important;box-shadow:var(--r-shadow)!important}
 @media(max-width:900px){html body #os-future .ox-ch .ox-tile.pp-photo{min-height:0}html body #os-future .pp-photo .pp-img{position:relative;inset:auto;width:100%;height:360px}html body #os-future .pp-photo .ox-phone{position:relative!important;right:auto;bottom:auto;transform:none;margin:-80px auto 0!important}}
 
@@ -7344,4 +7344,30 @@ html body :is(#sol-banks#sol-banks,#sol-brokerages#sol-brokerages,#sol-wealth#so
 
 
 
+
+<style id="home-fixes-2026-12-03">
+
+html body #home #vh .vh-vids video#vh-v3{filter:none!important;object-position:50% 0!important;transform:translateX(14%)!important;-webkit-mask-image:linear-gradient(62deg,transparent 12%,#000 45%);mask-image:linear-gradient(62deg,transparent 12%,#000 45%)}
+@media (max-width:1180px){html body #home #vh .vh-vids video#vh-v3{visibility:hidden!important}}
+
+@media (min-width:901px){
+html.hc-live{--lg:98px;--lp:40px;--lb:24px;--vhh:clamp(468px,calc(100svh - 80px - var(--lg) - var(--lp) - var(--lb)),75svh)}
+html.hc-live body #home #vh{height:var(--vhh)!important}
+html.hc-live body #home .hp-lede{padding-top:var(--lp)!important}
+html.hc-live body #home #vh .vh-console{bottom:min(220px,calc(var(--vhh) - 300px))!important}
+}
+@media (min-width:1240px){html.hc-live body #home #vh .vh-console{bottom:auto!important;top:min(190px,calc(var(--vhh) - 372px))!important}}
+@media (min-width:901px) and (min-height:1020px){html.hc-live{--lp:64px}}
+@media (min-width:901px) and (max-height:760px){html.hc-live{--lp:24px;--lb:16px}}
+@media (min-width:901px) and (max-height:700px){html.hc-live{--lg:69px;--lp:16px;--lb:8px}html.hc-live body #home .hp-lede p.hp-lede-1{font-size:28px!important}}
+
+@media (max-width:600px){
+html.hc-live body #home #vh,html body #home #vh{height:650px!important}
+html body #home #vh .vh-copy{padding-top:28px!important}
+html body #home .hp-lede{padding-top:20px!important}
+html body #home .hp-lede p{font-size:24px!important}
+}
+
+html body #home .hm-row-tile[style*="#DDD0EA"]{background-color:var(--r-stone)!important;background-image:none!important;box-shadow:inset 0 0 0 1px rgba(120,113,108,.10)!important}
+</style>
 </body></html>
